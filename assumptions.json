@@ -1,0 +1,137 @@
+{
+  "note": "Every assumption used by the experiments. Each entry has a value, a tested range, a plain description and a source. Scripts read this file and nothing else for these values.",
+  "assumptions": {
+    "visit_gap_minutes": {
+      "value": 30,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_safari": {
+      "value": 0.25,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "safari_script_storage_days": {
+      "value": 7,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "server_cookie_days": {
+      "value": 400,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "safari_server_cookie_days": {
+      "value": 400,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_refuse_consent": {
+      "value": 0.05,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_adblock": {
+      "value": 0.25,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_adblock_blocks_first_party": {
+      "value": 0,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_inapp": {
+      "value": 0.1,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_inapp_link_carry": {
+      "value": 0.9,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_login": {
+      "value": 0.1,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_checkout_domain": {
+      "value": 0.2,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_checkout_link_carry": {
+      "value": 1,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_checkout_email": {
+      "value": 1,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_checkout_phone": {
+      "value": 0.5,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "webhook_retries": {
+      "value": 3,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "max_group_size": {
+      "value": 4,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_shared_device": {
+      "value": 0.02,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_shared_email": {
+      "value": 0.02,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_shared_phone": {
+      "value": 0.01,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_reassigned_phone": {
+      "value": 0.005,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    },
+    "p_forwarded_link": {
+      "value": 0.01,
+      "range": null,
+      "description": "",
+      "source": "NOT SOURCED YET"
+    }
+  }
+}
