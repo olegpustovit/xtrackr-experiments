@@ -6,14 +6,15 @@ This repository holds everything needed to repeat the results: the download scri
 
 **Status: work in progress.** Results in this repository are not final until this line is removed.
 
-## The four questions
+## The three questions
 
 | | Question | Folder |
 |---|---|---|
 | 1 | When a shopper comes back and buys, how often is the purchase connected to that shopper's first visit? | `q1_tracking_setups/` |
 | 2 | After the cookie is gone, can the shop recognise a returning shopper only from the products they look at? | `q2_probabilistic_matching/` |
 | 3 | How many more purchases are connected when the shop collects an exact identifier earlier? | `q3_earlier_identification/` |
-| 4 | How much computing power does FPTA need? | `q4_speed/` |
+
+A speed test of the software is in `q4_speed/`. It supports one paragraph of the paper and is not a research question.
 
 Each folder has its own README with the method, the command, the expected run time and the result files.
 
