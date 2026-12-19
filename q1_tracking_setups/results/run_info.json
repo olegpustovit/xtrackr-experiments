@@ -1,0 +1,249 @@
+{
+ "datasets": {
+  "otto": {
+   "buyers_in_main_runs": 5847,
+   "buyers_in_sensitivity_runs": 226,
+   "stages": {
+    "baseline": 1967,
+    "check": 467,
+    "switch": 307,
+    "oat": 1119,
+    "joint": 740
+   },
+   "sessions_in_check_with_all_sessions": 13162,
+   "buyers_in_browser_switch_runs": 952,
+   "xtrackr_runs": 840,
+   "seconds_total": 4599,
+   "xtrackr_runs_reused_after_an_interruption": 4,
+   "seconds_in_xtrackr": 3575,
+   "seconds_in_scoring": 1024,
+   "load_average_at_end": 27.83642578125
+  },
+  "retailrocket": {
+   "buyers_in_main_runs": 5769,
+   "buyers_in_sensitivity_runs": 249,
+   "stages": {
+    "baseline": 2010,
+    "switch": 298,
+    "oat": 964,
+    "joint": 917
+   },
+   "buyers_in_browser_switch_runs": 984,
+   "xtrackr_runs": 830,
+   "seconds_total": 4189,
+   "xtrackr_runs_reused_after_an_interruption": 6,
+   "seconds_in_xtrackr": 3319,
+   "seconds_in_scoring": 870,
+   "load_average_at_end": 70.2421875,
+   "preparation": {
+    "dataset": "retailrocket",
+    "source_file": "events.csv",
+    "event_rows_read": 2756101,
+    "visitors_read": 1407580,
+    "visitors_with_a_purchase": 11719,
+    "sample_seed": 20260,
+    "retailrocket_buyers.jsonl": {
+     "per_million": 500000,
+     "sessions": 5769
+    },
+    "purchase_item_rows_in_sample": 10772,
+    "purchases_in_sample_after_joining_items_of_one_transaction": 8581,
+    "seconds": 37.1
+   }
+  }
+ },
+ "xtrackr_commit": "7665b5b97ea8fb8c39c7fe029222927dce949679",
+ "postgres": "postgres (PostgreSQL) 18.7",
+ "python": "3.13.17",
+ "machine": "arm64 Darwin 27.2.0, 8 cores",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "stages_run": [
+  "baseline",
+  "check",
+  "switch",
+  "oat",
+  "joint"
+ ],
+ "joint_draws": 200,
+ "sample_seed": 20260,
+ "sensitivity_per_million": 40000,
+ "scorers_agree": "yes, in every run (the script stops otherwise)",
+ "purchase_unit": "order",
+ "browser_switch": {
+  "browsers_per_shopper": 3,
+  "p_browser_switch": 0.1,
+  "range": [
+   0,
+   0.3
+  ],
+  "source": "NOT SOURCED. Values of the pilot script (xt-adv2/c-systems/scripts/carriers.py: 0, 0.1, 0.3). Needs a source."
+ },
+ "values_used": {
+  "visit_gap_minutes": 30.0,
+  "p_safari": 0.22,
+  "safari_script_storage_days": 7.0,
+  "server_cookie_days": 400.0,
+  "safari_server_cookie_days": 400.0,
+  "p_refuse_consent": 0.12,
+  "p_adblock": 0.31,
+  "p_adblock_blocks_first_party": 0.0,
+  "p_inapp": 0.1,
+  "p_inapp_link_carry": 0.9,
+  "p_login": 0.1,
+  "p_checkout_domain": 0.2,
+  "p_checkout_link_carry": 1.0,
+  "p_checkout_email": 1.0,
+  "p_checkout_phone": 0.5,
+  "webhook_retries": 3.0,
+  "max_group_size": 4.0,
+  "p_shared_device": 0.02,
+  "p_shared_email": 0.02,
+  "p_shared_phone": 0.01,
+  "p_reassigned_phone": 0.005,
+  "p_forwarded_link": 0.01
+ },
+ "ranges_used": {
+  "visit_gap_minutes": {
+   "low": 15.0,
+   "high": 60.0,
+   "from": "assumptions.json"
+  },
+  "p_safari": {
+   "low": 0.15,
+   "high": 0.35,
+   "from": "assumptions.json"
+  },
+  "safari_script_storage_days": {
+   "low": 1.0,
+   "high": 7.0,
+   "from": "assumptions.json"
+  },
+  "server_cookie_days": {
+   "low": 30.0,
+   "high": 400.0,
+   "from": "assumptions.json"
+  },
+  "safari_server_cookie_days": {
+   "low": 7.0,
+   "high": 400.0,
+   "from": "assumptions.json"
+  },
+  "p_refuse_consent": {
+   "low": 0.05,
+   "high": 0.8,
+   "from": "assumptions.json"
+  },
+  "p_adblock": {
+   "low": 0.15,
+   "high": 0.4,
+   "from": "assumptions.json"
+  },
+  "p_adblock_blocks_first_party": {
+   "low": 0.0,
+   "high": 0.5,
+   "from": "assumptions.json"
+  },
+  "p_inapp": {
+   "low": 0.02,
+   "high": 0.3,
+   "from": "assumptions.json"
+  },
+  "p_inapp_link_carry": {
+   "low": 0.0,
+   "high": 1.0,
+   "from": "assumptions.json"
+  },
+  "p_login": {
+   "low": 0.02,
+   "high": 0.4,
+   "from": "assumptions.json"
+  },
+  "p_checkout_domain": {
+   "low": 0.0,
+   "high": 0.5,
+   "from": "assumptions.json"
+  },
+  "p_checkout_link_carry": {
+   "low": 0.5,
+   "high": 1.0,
+   "from": "assumptions.json"
+  },
+  "p_checkout_email": {
+   "low": 0.8,
+   "high": 1.0,
+   "from": "assumptions.json"
+  },
+  "p_checkout_phone": {
+   "low": 0.39,
+   "high": 1.0,
+   "from": "assumptions.json"
+  },
+  "webhook_retries": {
+   "low": 0.0,
+   "high": 8.0,
+   "from": "assumptions.json"
+  },
+  "max_group_size": {
+   "low": 1.0,
+   "high": 8.0,
+   "from": "assumptions.json"
+  },
+  "p_shared_device": {
+   "low": 0.0,
+   "high": 0.1,
+   "from": "assumptions.json"
+  },
+  "p_shared_email": {
+   "low": 0.0,
+   "high": 0.05,
+   "from": "assumptions.json"
+  },
+  "p_shared_phone": {
+   "low": 0.0,
+   "high": 0.05,
+   "from": "assumptions.json"
+  },
+  "p_reassigned_phone": {
+   "low": 0.0,
+   "high": 0.02,
+   "from": "assumptions.json"
+  },
+  "p_forwarded_link": {
+   "low": 0.0,
+   "high": 0.05,
+   "from": "assumptions.json"
+  }
+ },
+ "sources": {
+  "visit_gap_minutes": "Google Analytics Help, 'Configure your Google tag settings', session timeout section (Google, page checked 2026): \"The default timeout is 30 minutes but can be adjusted here.\" 30 minutes is the default visit (session) timeout of Google Analytics. The range covers shorter and longer timeouts that shops set.",
+  "p_safari": "StatCounter Global Stats, browser market share, Germany, all devices, August 2022 (the month of the OTTO data): Safari 22.35%. Germany 2025 monthly values: 15.11% to 23.35% (mean 17.57%); worldwide 2025: 13.27% to 17.99%. StatCounter Germany, operating systems, August 2022: iOS 19.29%, OS X 8.4%. WebKit blog 'App-Bound Domains' (2020): \"in iOS 14.0 and macOS Big Sur, Intelligent Tracking Prevention (ITP), is enabled by default in all WKWebView applications\", so every browser on iOS uses the same rules as Safari. The upper end of the range allows for all iOS browsers plus Safari on Mac. StatCounter counts page views, not people. Monthly figures were downloaded as CSV from StatCounter's chart for Germany and for the world.",
+  "safari_script_storage_days": "WebKit, 'Tracking Prevention in WebKit' (webkit.org, page checked 2026): \"ITP deletes all cookies created in JavaScript and all other script-writeable storage after 7 days of no user interaction with the website.\" The same page: when a visit arrives through a link with a tracking identifier from a site classified as a tracker, \"ITP ... caps the expiry of cookies created in JavaScript on the landing webpage to 24 hours\"; 1 day is the low end of the range. This limit applies whatever the server's IP address is.",
+  "server_cookie_days": "Chrome for Developers, 'Cookie Expires and Max-Age attributes now have upper limit' (2022): \"As of Chrome release M104 (August 2022) cookies can no longer set an expiration date more than 400 days in the future.\" IETF draft-ietf-httpbis-rfc6265bis (current draft, checked 2026): \"The limit SHOULD NOT be greater than 400 days (34560000 seconds)\". The low end of the range stands for shoppers who clear cookies; we found no measurement of how often that happens.",
+  "safari_server_cookie_days": "WebKit, 'Tracking Prevention in WebKit' (checked 2026): \"ITP detects third-party CNAME cloaking and third-party IP address cloaking requests and caps the expiry of any cookies set in the HTTP response to 7 days.\" WebKit commit 255849@main, 'Cap cookie lifetimes to 7 days for responses from third party IP addresses' (bug 246477, 21 Oct 2022): the IP check is used \"only in the case where the resolved CNAME of the incoming response is empty\"; \"If the IP address of the response is _mostly_ different than the IP address of the main resource response (i.e. by comparing the matching subnet mask length of the two addresses)\" the 7-day cap applies, and the threshold \"is arbitrarily chosen to be half the IP address length (i.e. 16 for IPv4, and 64 for IPv6)\". Meaning: the cap applies when (a) the subresource host is a CNAME to a third-party domain that differs from the page host's own CNAME, or (b) it has no CNAME and its IP address shares fewer than the first 16 bits (IPv4) or 64 bits (IPv6) with the IP address that served the page. The commit also says that for two addresses of different families (IPv4 and IPv6) the matching length is 0, so a page loaded over IPv6 and an endpoint reached over IPv4 (or the reverse) also gets the 7-day cap. If the tracking endpoint is on the same server, or the same /16 (IPv4) or /64 (IPv6) network as the page, the server-set cookie keeps its full lifetime. We found no WebKit statement of a general maximum for Safari, so the value uses the 400-day limit of server_cookie_days. Which Safari release first shipped the IP rule is not stated in the WebKit sources we read; secondary sources (for example PPC Land, 2026) say Safari 16.4, 27 March 2023, and the Safari 16.4 release notes do not mention it. Use 400 for a tracking setup that serves its endpoint from the shop's own server or network, and 7 for one served from a different provider's network. safari_script_storage_days stays at 7 in both cases.",
+  "p_refuse_consent": "Utz, Degeling, Fahl, Schaub, Holz, '(Un)informed Consent: Studying GDPR Consent Notices in the Field', ACM CCS 2019 (field study on a German website, over 80,000 visitors). With a two-button notice (Accept / Decline), 10.1% to 14.3% of visitors clicked Decline (mobile and desktop, with and without highlighting of Accept), and 44.7% to 68.0% did not interact with the notice at all (Figure 4). The value uses explicit refusal. The upper end of the range covers a strict reading in which a visitor who ignores the notice has not consented.",
+  "p_adblock": "eyeo, 'Ad-blocking report 2026' (2026), '2025 ad-blocking rate reference table', measured by Blockthrough from site traffic with bait URLs on the first day of each month in 2025: Germany 31%; other countries range from 15% (Japan) to 41% (Indonesia), USA 33%. The same report: ad-blocking users are \"30% of the total internet population\".",
+  "p_adblock_blocks_first_party": "Assumed. no published source found; tested over the range. A value of 0 is the most favourable value for the first-party tracking setups, so results should be read over the whole range.",
+  "p_inapp": "Assumed. no published source found; tested over the range. The UK Competition and Markets Authority, 'Mobile browsers and cloud gaming market investigation, WP4: In-app browsing within the iOS and Android mobile ecosystems' (5 July 2024), withholds the industry figures; it reports that time spent in one app's in-app browser ranged \"from less than 1% to as high as 15% of overall time spent in the app\".",
+  "p_inapp_link_carry": "Assumed. no published source found; tested over the range. This depends on how the shop builds its links, so the full range is tested.",
+  "p_login": "Assumed. no published source found; tested over the range. We found no public measurement of the share of shop visits with a login.",
+  "p_checkout_domain": "Assumed. no published source found; tested over the range.",
+  "p_checkout_link_carry": "Assumed. no published source found; tested over the range. This depends on how the shop is set up.",
+  "p_checkout_email": "Assumed. no published source found; tested over the range. Shops normally need an email address to send the order confirmation; the range allows for checkouts (for example some wallet payments) that do not pass it on.",
+  "p_checkout_phone": "Baymard Institute, 'Explain Why You Require a Phone Number' (2020, updated 29 July 2025): \"39% of sites in our ecommerce UX benchmark require users to provide their phone number without any sort of explanation.\" This is a lower bound (sites that require it with an explanation, or ask for it as optional, are not counted). The value 0.5 is assumed within [0.39, 1].",
+  "webhook_retries": "Shopify developer documentation, 'Deliver webhooks through HTTPS' (checked 2026): \"If Shopify receives no response or an error, it retries 8 times over the next 4 hours.\" and 'Ignore duplicates': \"Shopify minimizes duplicate deliveries, but your app might receive the same webhook more than once\". 8 is the upper end; the value 3 is assumed, as no published rate of duplicate deliveries was found.",
+  "max_group_size": "Assumed. no published source found; tested over the range. This is a limit of the simulation, not a measured value.",
+  "p_shared_device": "Assumed. no published source found; tested over the range. We found surveys of household device ownership but no measured rate of one shop's visitors sharing a browser.",
+  "p_shared_email": "Assumed. no published source found; tested over the range.",
+  "p_shared_phone": "Assumed. no published source found; tested over the range.",
+  "p_reassigned_phone": "Assumed value. Context: US Federal Communications Commission, Second Report and Order FCC 18-177 (13 December 2018): \"Approximately 35 million numbers are disconnected and made available for reassignment\" each year in the United States. We found no published figure that turns this into a per-shopper rate for one shop, so the value is tested over the range.",
+  "p_forwarded_link": "Assumed. no published source found; tested over the range."
+ },
+ "seconds_wall_clock": 4599,
+ "note_on_run_time": "The two datasets run side by side, so the wall-clock time is the time of the slower one."
+}
