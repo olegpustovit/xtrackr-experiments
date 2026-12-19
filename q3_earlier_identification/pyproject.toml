@@ -1,0 +1,10 @@
+[project]
+name = "q3-earlier-identification"
+version = "0.1.0"
+description = "Question 3: how many more purchases are connected when the shop collects an exact identifier earlier"
+requires-python = "==3.13.*"
+# Standard library only. No third-party packages.
+dependencies = []
+
+[tool.uv]
+package = false

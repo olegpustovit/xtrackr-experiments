@@ -1,0 +1,74 @@
+{
+ "note": "Assumptions that Question 3 needs and that are not in the shared assumptions.json. Same format: value, range, description, source. The cookie-loss assumption set also uses the low end of the shared range of safari_server_cookie_days (7 days).",
+ "assumptions": {
+  "p_second_device": {
+   "value": 0.15,
+   "range": [
+    0,
+    0.3
+   ],
+   "description": "Share of visits made on the shopper's second device, which has its own browser and its own cookies. The xtrackr simulation has no second device, so the default assumption set uses 0; only the cookie-loss assumption set and the sensitivity runs use this value.",
+   "source": "NOT SOURCED YET. Round-two pilot (f-security) used 0.15 without a source."
+  },
+  "ask_acceptance": {
+   "value": 0.3,
+   "range": [
+    0.1,
+    1
+   ],
+   "description": "Chance that a shopper gives an email address when the shop asks before checkout (for example when they add to cart or on a second visit). Tested at 0.1, 0.3, 0.5 and 1.0, as set by the research question.",
+   "source": "NOT SOURCED YET. Huang et al. 2021 (Information Systems Research 32(3)) measure registration with early versus checkout prompts, not this exact rate."
+  },
+  "switch_delay_seconds": {
+   "value": 8,
+   "range": [
+    2,
+    60
+   ],
+   "description": "Mean time between the first page in an app's built-in browser and the same page loading in the system browser after the shopper taps 'open in browser'. Drawn from an exponential distribution. Only matters for the one-time token, which expires.",
+   "source": "NOT SOURCED YET. Round-two pilot (a-tracking) assumed a median of 8 seconds."
+  },
+  "token_lifetime_minutes": {
+   "value": 10,
+   "range": [
+    0.5,
+    60
+   ],
+   "description": "How long a one-time signed link token is accepted after it is made. A design choice of the tracking setup, not a fact about shoppers.",
+   "source": "Design choice. GA4's cross-domain linker parameter is also short-lived; its exact lifetime is not verified here."
+  },
+  "p_forwarded_token_unused": {
+   "value": 0.5,
+   "range": [
+    0,
+    1
+   ],
+   "description": "Share of forwarded links whose one-time token was not already used by the sender's own browser before the other person opens it.",
+   "source": "NOT SOURCED YET. No public data."
+  },
+  "p_forwarded_open_within_lifetime": {
+   "value": 0.2,
+   "range": [
+    0,
+    1
+   ],
+   "description": "Share of forwarded links that the other person opens within the token lifetime (token_lifetime_minutes).",
+   "source": "NOT SOURCED YET. No public data on how fast shared shop links are opened."
+  },
+  "window_days": {
+   "value": 28,
+   "range": null,
+   "description": "Attribution window in days: the target is the shopper's first event in the 28 days before the purchase. Equal to xtrackr's retroactive attribution window.",
+   "source": "xtrackr REHYDRATE_DAYS = 28 (crates/core/src/components/identity/repository.rs) at the pinned commit."
+  },
+  "max_orders_per_shopper": {
+   "value": 20,
+   "range": [
+    10,
+    1000000
+   ],
+   "description": "Data IDs with more orders than this in the dataset are left out (with all their events). In RetailRocket, 64 IDs with more than 20 orders (one has 526) make 23% of all orders; they are unlikely to be single ordinary shoppers and would dominate every share. In OTTO only 6 IDs of the 1% sample are above 20. The upper end of the range (1,000,000) means no cap.",
+   "source": "Data-cleaning choice made for this experiment; counts from the caches (see results/run_info.json)."
+  }
+ }
+}

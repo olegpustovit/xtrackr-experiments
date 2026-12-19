@@ -1,0 +1,49 @@
+{
+ "seconds": 1.4,
+ "job_seconds_sum": 6851.6,
+ "processes": 2,
+ "seeds": 5,
+ "jobs": 300,
+ "hardware": "Apple M1, 8 cores, Darwin (machine shared with other jobs)",
+ "python": "3.13.17",
+ "otto_per_million": 2000,
+ "datasets": {
+  "OTTO": {
+   "source_meta": {
+    "dataset": "otto",
+    "source": "/Users/snowbear/.local/share/agentpack/projects/xtrackr-experiments/data/otto/otto-recsys-train.zip",
+    "sessions_read": 12899779,
+    "sessions_kept": 129101,
+    "events_kept": 2139802,
+    "broken_lines_skipped": 0,
+    "per_million": 10000,
+    "salt": 20260,
+    "seconds": 937.8,
+    "sessions_used_in_run": 25774,
+    "ids_above_order_cap": 0,
+    "orders_of_ids_above_order_cap": 0,
+    "orders_total": 4960
+   },
+   "sessions_used": 25774,
+   "groups": 3175,
+   "eligible_mean": 4922.0
+  },
+  "RetailRocket": {
+   "source_meta": {
+    "dataset": "retailrocket",
+    "source": "/Users/snowbear/.local/share/agentpack/projects/xtrackr-experiments/data/retailrocket/events.csv",
+    "rows_read": 2756101,
+    "visitors": 1407580,
+    "events_kept": 2754006,
+    "seconds": 696.0,
+    "sessions_used_in_run": 1407580,
+    "ids_above_order_cap": 64,
+    "orders_of_ids_above_order_cap": 4758,
+    "orders_total": 20362
+   },
+   "sessions_used": 1407580,
+   "groups": 11649,
+   "eligible_mean": 15484.0
+  }
+ }
+}
