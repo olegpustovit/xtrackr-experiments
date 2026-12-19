@@ -1,0 +1,170 @@
+{
+ "note": "Values that Question 1 needs and that are not in ../assumptions.json. Same format. The ranges under sensitivity_ranges are used ONLY for an assumption whose range in ../assumptions.json is null. As soon as ../assumptions.json has a range, that range is used and the entry here is ignored.",
+ "assumptions": {
+  "purchase_unit": {
+   "value": "order",
+   "range": null,
+   "description": "What counts as one purchase. 'order': all ordered products of one shopper with the same timestamp are one purchase. 'item' would count a basket of five products as five purchases.",
+   "source": "Design choice of this experiment; not an empirical value."
+  },
+  "attribution_windows_days": {
+   "value": [
+    7,
+    28,
+    null
+   ],
+   "range": null,
+   "description": "How far back before a purchase we look for the shopper's first visit. null means no limit.",
+   "source": "Design choice of this experiment; 7 and 28 days are common settings in advertising tools; not an empirical value."
+  },
+  "retroactive_attribution_days": {
+   "value": 28,
+   "range": null,
+   "description": "FPTA connects anonymous page views of a browser from this many days before the browser is identified. Fixed in xtrackr (REHYDRATE_DAYS in crates/core/src/components/identity/repository.rs). It cannot be changed from the simulation config.",
+   "source": "xtrackr source code at the pinned version."
+  },
+  "p_browser_switch": {
+   "value": 0.1,
+   "range": [
+    0,
+    0.3
+   ],
+   "description": "Browser-switch runs only. Before each visit after the first, the shopper changes to another of their browsers with this probability.",
+   "source": "NOT SOURCED. Values of the pilot script (xt-adv2/c-systems/scripts/carriers.py: 0, 0.1, 0.3). Needs a source."
+  },
+  "browsers_per_shopper": {
+   "value": 3,
+   "range": null,
+   "description": "Browser-switch runs only. Number of browsers (for example phone, laptop, work computer) of each shopper.",
+   "source": "NOT SOURCED. Value of the pilot script (xt-adv2/c-systems/scripts/carriers.py). Needs a source."
+  }
+ },
+ "sensitivity_ranges": {
+  "p_safari": {
+   "range": [
+    0.1,
+    0.5
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "safari_script_storage_days": {
+   "range": [
+    1,
+    7
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "safari_server_cookie_days": {
+   "range": [
+    7,
+    400
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_refuse_consent": {
+   "range": [
+    0,
+    0.3
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_adblock": {
+   "range": [
+    0.05,
+    0.4
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_adblock_blocks_first_party": {
+   "range": [
+    0,
+    0.5
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_inapp": {
+   "range": [
+    0,
+    0.3
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_inapp_link_carry": {
+   "range": [
+    0,
+    1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_login": {
+   "range": [
+    0,
+    0.5
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_checkout_domain": {
+   "range": [
+    0,
+    1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_checkout_link_carry": {
+   "range": [
+    0.5,
+    1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_checkout_email": {
+   "range": [
+    0.5,
+    1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_checkout_phone": {
+   "range": [
+    0,
+    1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_shared_device": {
+   "range": [
+    0,
+    0.1
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_shared_email": {
+   "range": [
+    0,
+    0.05
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_shared_phone": {
+   "range": [
+    0,
+    0.05
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_reassigned_phone": {
+   "range": [
+    0,
+    0.02
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  },
+  "p_forwarded_link": {
+   "range": [
+    0,
+    0.05
+   ],
+   "source": "NOT SOURCED. Placeholder range chosen by the Question 1 helper so that the sensitivity analysis can run before ../assumptions.json has ranges."
+  }
+ }
+}

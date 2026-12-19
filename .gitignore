@@ -1,9 +1,9 @@
-data/*
 !data/README.md
 !data/checksums.sha256
+*.pyc
+.DS_Store
 .venv/
 __pycache__/
-*.pyc
-cache/
-.DS_Store
 build/
+cache/
+data/*

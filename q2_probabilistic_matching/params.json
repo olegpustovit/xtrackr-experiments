@@ -1,0 +1,77 @@
+{
+  "note": "Experiment settings for Question 2. These are choices of the experiment design, not assumptions about the world. Assumptions about the world are read from ../assumptions.json and ./extra_assumptions.json.",
+  "otto_zip": "data/otto/otto-recsys-train.zip",
+  "otto_member": "otto-recsys-train.jsonl",
+  "otto_sample_one_in": 8,
+  "retailrocket_csv": "data/retailrocket/events.csv",
+  "shop_sizes": [
+    10000,
+    100000,
+    1000000
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "split": {
+    "train": 0.3,
+    "calibration": 0.3,
+    "test": 0.4
+  },
+  "budgets": [
+    0.01,
+    0.05
+  ],
+  "confidence_delta": 0.1,
+  "candidates_per_score": 3,
+  "embedding": {
+    "dim": 48,
+    "window": 5,
+    "negative": 5,
+    "min_count": 3,
+    "seed": 1,
+    "max_tokens": 10000000,
+    "token_steps": 20000000,
+    "min_epochs": 2,
+    "max_epochs": 10
+  },
+  "gap_sensitivity_shop_size": 100000,
+  "threads": 2,
+  "seeds_by_shop_size": {
+    "10000": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "hindsight_right_shares": [
+    0.01,
+    0.05
+  ],
+  "query_caps": {
+    "test": 12000,
+    "calibration": 12000,
+    "train_returning": 8000,
+    "train_new": 8000
+  }
+}

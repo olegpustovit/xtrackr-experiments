@@ -1,0 +1,26 @@
+{
+  "note": "Assumptions used only by Question 2 that are not in ../assumptions.json. Same format. To be merged by the coordinator.",
+  "assumptions": {
+    "q2_gap_days": {
+      "value": 7,
+      "range": [
+        1,
+        7,
+        14,
+        30
+      ],
+      "description": "Length of silence, in days, after which the shop no longer has the shopper's cookie. The main value is read from safari_script_storage_days in ../assumptions.json; this entry only adds the tested range, because that key has no range yet. 30 days is skipped for OTTO, which covers 28 days.",
+      "source": "Design choice of this experiment. The main value 7 is the Safari limit for cookies set by scripts (WebKit Intelligent Tracking Prevention 2.1, 2019, https://webkit.org/blog/8613/intelligent-tracking-prevention-2-1/)."
+    },
+    "q2_new_shopper_weight": {
+      "value": 1,
+      "range": [
+        0,
+        1,
+        "1/p_safari"
+      ],
+      "description": "How many brand-new shoppers are counted for each brand-new shopper recorded in the test window. 1 keeps the ratio of new shoppers to returning visits as recorded in the dataset. 0 removes all new shoppers (the best case for matching). 1/p_safari (4 when p_safari is 0.25) is the case where only Safari shoppers lose their cookie, new shoppers arrive on all browsers, and the shop does not use the browser name to tell them apart.",
+      "source": "Value 1 is measured from each dataset. The other two values are bounds chosen for this experiment; p_safari is read from ../assumptions.json."
+    }
+  }
+}
