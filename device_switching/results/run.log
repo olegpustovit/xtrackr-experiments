@@ -1,0 +1,56 @@
+{
+ "browser_ids_in_pairs": 240732,
+ "people": 60001,
+ "browser_ids_per_person": {
+  "2": 204,
+  "3": 36147,
+  "4": 11398,
+  "5": 5033,
+  "6": 2572,
+  "7": 1447,
+  "8": 957,
+  "9": 566,
+  "10": 417,
+  "11": 288
+ },
+ "browser_ids_with_page_views": 240732,
+ "by_gap": {
+  "15": {
+   "people_with_2plus_ids_and_views": 60001,
+   "visits_after_first": 5402439,
+   "switch_probability_pooled": 0.180066447765537,
+   "switch_probability_median_person": 0.1509433962264151,
+   "switch_probability_p25_p75_person": [
+    0.08695652173913043,
+    0.25
+   ],
+   "observed_days_median": 25.70437671296296
+  },
+  "30": {
+   "people_with_2plus_ids_and_views": 60001,
+   "visits_after_first": 4358270,
+   "switch_probability_pooled": 0.20667122505030666,
+   "switch_probability_median_person": 0.18181818181818182,
+   "switch_probability_p25_p75_person": [
+    0.10526315789473684,
+    0.2916666666666667
+   ],
+   "observed_days_median": 25.704315324074074
+  },
+  "60": {
+   "people_with_2plus_ids_and_views": 60001,
+   "visits_after_first": 3456329,
+   "switch_probability_pooled": 0.2382739027447908,
+   "switch_probability_median_person": 0.2222222222222222,
+   "switch_probability_p25_p75_person": [
+    0.12643678160919541,
+    0.35
+   ],
+   "observed_days_median": 25.693806585648147
+  }
+ }
+}
+
+real	4m39.992s
+user	2m19.323s
+sys	0m40.412s

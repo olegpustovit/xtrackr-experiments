@@ -122,3 +122,9 @@ On 2026-12-19 Kaggle served both datasets without a login. If that changes:
 4. Run `kaggle datasets download -d retailrocket/ecommerce-dataset -f events.csv -p data/retailrocket`
    and unzip it to `data/retailrocket/events.csv`.
 5. Run `scripts/download_data.sh --check`.
+
+## CIKM Cup 2016 Track 1 (cross-device entity linking)
+
+- **Source.** https://competitions.codalab.org/competitions/11171 (data link on the "Get data" page, a public Google Drive folder, updated 2021-10-14). File used: data-train-dca.zip, 890,031,222 bytes.
+- **Licence.** None stated on the challenge page. The page describes the data as fully anonymised and released for research. This repository does not redistribute it.
+- **Used for.** Measuring how often people change browser between visits (folder device_switching/).
